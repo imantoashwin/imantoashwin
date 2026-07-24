@@ -70,7 +70,7 @@
 </a>
 
 <a href="https://imantoashwin.dev">
-🌐 Portfolio
+<img src="https://img.icons8.com/fluency/48/domain.png" />
 </a>
 
 </p>
