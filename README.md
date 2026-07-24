@@ -9,7 +9,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Pre-final Year B.Tech Information Technology Student
+- 🎓 Engineering Graduate
 - 💻 Passionate about Full Stack Development
 - 🤖 Exploring AI, LLMs and Intelligent Applications
 - 🌱 Currently learning System Design & Advanced Backend
