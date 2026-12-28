@@ -1,94 +1,104 @@
-<h1 align="center">Hi 👋, I'm Anto Aswin</h1>
-<h3 align="center">🚀 Full Stack Developer | AI Enthusiast | Problem Solver</h3>
+# Hi 👋, I'm Anto Aswin
+
+<h3 align="center">Systems Engineer @ TCS | AI Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Developer;Next.js+Enthusiast;AI+%26+LLM+Explorer;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&center=true&vCenter=true&width=650&lines=Software+Developer;Full+Stack+Developer;Building+AI-Powered+Applications;Exploring+LLMs+%26+Agentic+AI;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Engineering Graduate
-- 💻 Passionate about Full Stack Development
-- 🤖 Exploring AI, LLMs and Intelligent Applications
-- 🌱 Currently learning System Design & Advanced Backend
-- 🚀 Love building scalable web applications
-- ⚡ Always curious about new technologies
+- 💼 Currently working as a **Systems Engineer at TCS**
+- 💻 Passionate about building scalable and efficient software applications.
+- 🤖 Exploring **Generative AI, Agentic AI, LLMs, and RAG systems**.
+- 🧠 Learning to build intelligent applications using **LangChain, LangGraph, and AI Agents**.
+- ⚙️ Interested in backend engineering, system design, and distributed architectures.
+- 🚀 Love transforming ideas into practical, impactful solutions.
+- ⚡ Believe in continuous learning and building things that make a difference.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
+### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,javascript,typescript" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript" />
 </p>
 
-### Frontend
+### ⚙️ Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
 </p>
 
-### Backend
+### 🤖 AI & LLM Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=pytorch" />
 </p>
 
-### Database
+### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,prisma" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,chromadb" />
 </p>
 
-### Tools & Technologies
+### 🔧 Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel,firebase,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,postman,docker,vercel" />
 </p>
 
 ---
 
+## 🚀 What I'm Currently Exploring
+
+- Building production-ready LLM applications.
+- Developing AI agents with LangGraph.
+- Implementing Retrieval-Augmented Generation (RAG).
+- Integrating Model Context Protocol (MCP) with AI applications.
+- Designing scalable backend services using FastAPI and Spring Boot.
+- Understanding system design and software architecture.
+
+---
 
 ## 🌐 Connect With Me
 
 <p align="left">
-
-<a href="https://github.com/imantoashwin">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/imantoashwin">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="mailto:antoashwn7@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-<a href="https://imantoashwin.dev">
-<img src="https://img.icons8.com/fluency/48/domain.png" />
-</a>
-
+  <a href="https://github.com/imantoashwin" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" width="45" />
+  </a>
+  <a href="https://linkedin.com/in/imantoashwin" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
+  </a>
+  <a href="mailto:antoashwn7@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="45" />
+  </a>
+  <a href="https://imantoashwin.dev" target="_blank">
+    <img src="https://img.icons8.com/fluency/48/domain.png" width="45" />
+  </a>
 </p>
 
 ---
 
-## 💡 Quote
-
-> "Code. Learn. Build. Repeat."
-
----
+## 💡 My Philosophy
 
 <p align="center">
-
-![](https://komarev.com/ghpvc/?username=imantoashwin&color=blueviolet)
-
+  <i>"Code. Learn. Build. Innovate. Repeat."</i>
 </p>
 
 <p align="center">
-⭐ Thanks for visiting my profile! ⭐
+  <img src="https://komarev.com/ghpvc/?username=imantoashwin&color=blueviolet&style=flat-square&label=Profile+Views" />
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Let's connect and build something amazing. ⭐
 </p>
