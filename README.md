@@ -43,7 +43,7 @@
   &nbsp;
   <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/crewai/default.svg" alt="CrewAI" height="32" />
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/ollama/light.svg" alt="Ollama" height="32" />
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/ollama/dark.svg" alt="Ollama" height="32" />
   &nbsp;
   <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/groq/default.svg" alt="Groq" width="24" height="24"/>
 </p>
