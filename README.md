@@ -36,10 +36,18 @@
 
 ### 🤖 AI & LLM Technologies
 
-<p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/CrewAI-6E56CF?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
+### 🤖 AI & LLM Technologies
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/langchain/color.svg" alt="LangChain" height="32" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/langgraph/default.svg" alt="LangGraph" height="32" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/crewai/default.svg" alt="CrewAI" height="32" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/ollama/default.svg" alt="Ollama" height="32" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/groq/wordmark.svg" alt="Groq" height="32" />
 </p>
 
 ### 🗄️ Databases
