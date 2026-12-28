@@ -14,7 +14,6 @@
 - 💻 Passionate about building scalable and efficient software applications.
 - 🤖 Exploring **Generative AI, Agentic AI, LLMs, and RAG systems**.
 - 🧠 Learning to build intelligent applications using **LangChain, LangGraph, and AI Agents**.
-- ⚙️ Interested in backend engineering, system design, and distributed architectures.
 - 🚀 Love transforming ideas into practical, impactful solutions.
 - ⚡ Believe in continuous learning and building things that make a difference.
 
@@ -68,7 +67,7 @@
 - Developing AI agents with LangGraph.
 - Implementing Retrieval-Augmented Generation (RAG).
 - Integrating Model Context Protocol (MCP) with AI applications.
-- Designing scalable backend services using FastAPI and Spring Boot.
+- Designing scalable backend services using FastAPI.
 - Understanding system design and software architecture.
 
 ---
