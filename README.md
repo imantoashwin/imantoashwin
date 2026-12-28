@@ -37,12 +37,9 @@
 ### 🤖 AI & LLM Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MCP-5B5BD6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge" />
-  <img src="https://skillicons.dev/icons?i=pytorch" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/CrewAI-6E56CF?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI" />
 </p>
 
 ### 🗄️ Databases
